@@ -1,7 +1,15 @@
+import arabic_reshaper
+from bidi.algorithm import get_display
+
+def fa(text):
+    display_text = get_display(arabic_reshaper.reshape(text))
+    return display_text
+
+
 def meno():
-    print("1) شروع مسابقه")
-    print("2) دیدن گزارش")
-    print("3) خروج")
+    print(fa("1) شروع مسابقه"))
+    print(fa("2) دیدن گزارش"))
+    print(fa("3) خروج"))
 
 def soal():
     soal_1 = {

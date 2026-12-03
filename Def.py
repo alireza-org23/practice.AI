@@ -1,5 +1,12 @@
 import arabic_reshaper
 from bidi.algorithm import get_display
+from datetime import datetime
+
+
+class Player:
+    def __init__(self, name):
+        self.name = name
+        self.score = 0
 
 def fa(text):
     display_text = get_display(arabic_reshaper.reshape(text))
@@ -33,3 +40,10 @@ def soal():
                 }
                 
     return soal_1
+
+
+def start_time():
+    return datetime.now().strftime("%H:%M")
+
+def finish_time():
+    return datetime.now().strftime("%H:%M")
